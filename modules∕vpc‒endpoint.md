@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_vpc_endpoint" {
-  source = "git::https://github.com/lambchr/tf-modules.git?ref=modules/vpc-endpoint/v1.1.0"
+  source = "git::https://github.com/lambchr/tf-modules.git?ref=modules/vpc-endpoint/v1.2.0"
 
   # See inputs below for additional required parameters
 }
@@ -53,7 +53,7 @@ No modules.
 | <a name="input_subnet_ids"></a> [subnet\_ids](#input\_subnet\_ids) | Default subnets IDs to associate with the VPC endpoints | `list(string)` | `[]` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | A map of tags to use on all edit | `map(string)` | `{}` | no |
 | <a name="input_timeouts"></a> [timeouts](#input\_timeouts) | Define maximum timeout for creating, updating, and deleting VPC endpoint resources | `map(string)` | `{}` | no |
-| <a name="input_vpc_id"></a> [vpc\_id](#input\_vpc\_id) | The ID of the VPC in which the endpoint will be used bump | `string` | `null` | no |
+| <a name="input_vpc_id"></a> [vpc\_id](#input\_vpc\_id) | The ID of the VPC in which the endpoint will be used | `string` | `null` | no |
 
 ## Outputs
 
@@ -67,6 +67,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.2.0` (2025-03-03)
+
+- :twisted_rightwards_arrows:**[PR #11](https://github.com/lambchr/tf-modules/pull/11)** - chore: fix PR closure bug
+- feat: normal change
 
 ## `v1.1.0` (2025-02-28)
 
