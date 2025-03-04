@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [modules/bucket](/lambchr/tf-modules/wiki/modules∕bucket) | v3.0.0 |
+| [modules/bucket](/lambchr/tf-modules/wiki/modules∕bucket) | v3.0.1 |
 | [modules/vpc-endpoint](/lambchr/tf-modules/wiki/modules∕vpc‒endpoint) | v1.3.1 |
 
 ## How to Use
