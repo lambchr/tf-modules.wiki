@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_vpc_endpoint" {
-  source = "git::https://github.com/lambchr/tf-modules.git?ref=modules/vpc-endpoint/v1.3.0"
+  source = "git::https://github.com/lambchr/tf-modules.git?ref=modules/vpc-endpoint/v1.3.1"
 
   # See inputs below for additional required parameters
 }
@@ -43,7 +43,7 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_endpoints"></a> [endpoints](#input\_endpoints) | A map of interface and/or gateway endpoints containing their properties and configurations. bump | `any` | `{}` | no |
+| <a name="input_endpoints"></a> [endpoints](#input\_endpoints) | A map of interface and/or gateway endpoints containing their properties and configurations. | `any` | `{}` | no |
 | <a name="input_security_group_description"></a> [security\_group\_description](#input\_security\_group\_description) | Description of the security group created | `string` | `null` | no |
 | <a name="input_security_group_ids"></a> [security\_group\_ids](#input\_security\_group\_ids) | Default security group IDs to associate with the VPC endpoints | `list(string)` | `[]` | no |
 | <a name="input_security_group_name"></a> [security\_group\_name](#input\_security\_group\_name) | Name to use on security group created. Conflicts with `security_group_name_prefix` | `string` | `null` | no |
@@ -67,6 +67,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.3.1` (2025-03-04)
+
+- :twisted_rightwards_arrows:**[PR #13](https://github.com/lambchr/tf-modules/pull/13)** - feat: switch workflows to use centeralised ones
+- fix: fake fix
 
 ## `v1.3.0` (2025-03-03)
 
